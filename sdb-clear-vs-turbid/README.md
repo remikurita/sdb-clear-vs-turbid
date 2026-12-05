@@ -5,16 +5,7 @@ Description: depth is predicted from Sentinel-2 surface reflectance (ACOLITE, Da
 ## Repository layout
  `Caicos_workflow.ipynb`  **Full Caicos pipeline for XGBoost SDB ML** 
  `Winyah_workflow.ipynb`  **Full Winyah Bay pipeline for XGBoost SDB ML** 
- `analysis/`  Baselines, optical depth limit, turbidity analysis, feature importance and report figures 
- `figures/`  Figures produced by `analysis/03_report_figures.ipynb` 
-
-## On Contents and Running the Code
-ACOLITE atmospheric correction of the Sentinel-2 L1C scenes is run first, outside these files. 
-
-**Analysis**
-1. `01_baselines_depthlimit_importance.py` - null, Stumpf, Random Forest and XGBoost on identical rows; random vs grouped split; RMSE by depth bin; permutation importance
-2. `02_turbidity_acolite.py` - ACOLITE Dogliotti (2015) turbidity at each out-of-fold Winyah pixel; error by depth and turbidity tercile
-3. `03_report_figures.ipynb` - all report figures
+ `figures/`  Baselines, optical depth limit, turbidity analysis, feature importance and report figres 
 
 ## Environment
 Python 3.11 (Miniforge). Create the environment with
