@@ -5,10 +5,6 @@
 #  2. computes out-of-fold RMSE in 1 m depth bins and the optical depth limit (RMSE <= 20% of depth and lower than the null model, starting at 2 m)
 #  3. computes permutation importance of each saved XGBoost model on 20,000 held-out pixels
 #  4. runs a quick Winyah turbidity check with red reflectance (the report uses 02_turbidity_acolite.py for this instead)
-# Only the baselines are trained here; the XGBoost results are read from disk.
-# Run in Miniforge:
-#   conda activate xgboost
-#   python 01_baselines_depthlimit_importance.py      (~15-30 min)
 
 # ===== IMPORTS =====
 import os
