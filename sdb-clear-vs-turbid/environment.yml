@@ -1,0 +1,24 @@
+name: xgboost
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - xgboost
+  - optuna
+  - shap
+  - matplotlib
+  - cmocean
+  - contextily
+  - geopandas
+  - shapely
+  - pyproj
+  - rasterio
+  - rioxarray
+  - xarray
+  - netcdf4
+  - jupyterlab
+  - sliderule
