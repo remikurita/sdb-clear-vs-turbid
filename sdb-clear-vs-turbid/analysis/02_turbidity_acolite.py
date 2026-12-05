@@ -1,13 +1,8 @@
 # Turbidity and error at matched depth (Winyah Bay)
-#
 # This script tests whether error increases with turbidity, using ACOLITE's own turbidity products:
 #  1. mosaics TUR_Dogliotti2015, TUR_Nechad2016 and SPM_Nechad2016 from the ACOLITE L2W files onto the model grid, one per date
 #  2. looks up turbidity at every out-of-fold pixel of the final Winyah model, on that pixel's own image date
 #  3. reports median |error| by depth bin and turbidity tercile, and the Spearman correlation within each depth bin
-# Nothing existing is overwritten.
-# Run in Miniforge:
-#   conda activate xgboost
-#   python 02_turbidity_acolite.py
 
 # ===== IMPORTS =====
 import os
